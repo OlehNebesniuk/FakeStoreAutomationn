@@ -3,20 +3,29 @@ package base;
 import common.CommonActions;
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
-import org.testng.annotations.*;
+import org.testng.annotations.AfterSuite;
+import org.testng.annotations.AfterTest;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.BeforeSuite;
 import pages.BasePage;
-import pages.fake_store_list.Header;
+import pages.cart_page.CartPage;
+import pages.fake_store_list.HomePage;
 import pages.fake_store_list.ProductList;
+import pages.login_page.LoginPage;
 import pages.product_details.ProductDetails;
 
-import static common.Config.*;
+import static common.Config.CLEAR_COOKIES_AND_STORAGE;
+import static common.Config.CLOSE_BROWSER;
+import static constants.Constants.Urls.HOME_PAGE;
 
 public class BaseTest {
     protected static WebDriver driver;
     protected BasePage basePage;
     protected ProductList productList;
     protected ProductDetails productDetails;
-    protected Header header;
+    protected HomePage homePage;
+    protected LoginPage loginPage;
+    protected CartPage cartPage;
 
     @BeforeSuite
     public void initialSetUp() {
@@ -29,10 +38,15 @@ public class BaseTest {
         basePage = new BasePage(driver);
         productList = new ProductList(driver);
         productDetails = new ProductDetails(driver);
-        header = new Header(driver);
+        homePage = new HomePage(driver);
+        loginPage = new LoginPage(driver);
+        cartPage = new CartPage(driver);
+
+        homePage.open(HOME_PAGE);
+
     }
     @AfterTest
-    public void ClearCookies() {
+    public void clearCookies() {
         if (CLEAR_COOKIES_AND_STORAGE) {
             driver.manage().deleteAllCookies();
             ((JavascriptExecutor) driver).executeScript("window.localStorage.clear();");

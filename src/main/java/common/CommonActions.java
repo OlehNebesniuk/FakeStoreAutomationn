@@ -8,7 +8,7 @@ import org.openqa.selenium.firefox.FirefoxDriver;
 import java.time.Duration;
 
 import static common.Config.BROWSER;
-import static constants.Сonstants.TimeoutVariable.IMPLICIT_WAIT;
+import static constants.Constants.Timeouts.IMPLICIT_WAIT;
 
 public class CommonActions {
     public static WebDriver createDriver() {
