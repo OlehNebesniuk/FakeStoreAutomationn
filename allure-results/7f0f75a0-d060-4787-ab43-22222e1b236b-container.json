@@ -1,0 +1,1 @@
+{"uuid":"7f0f75a0-d060-4787-ab43-22222e1b236b","name":"FakeStoreTest","children":["f4398046-1aa3-476a-b1b6-a26387a85277"],"befores":[],"afters":[{"name":"clearCookies","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1771957342235,"stop":1771957342292}],"start":1771957331966,"stop":1771957342292}

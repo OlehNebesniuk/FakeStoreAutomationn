@@ -1,0 +1,1 @@
+{"uuid":"ab8aaf1c-82a6-43da-ac1f-a04c9b4e199e","name":"shopping_cart_test.CheckoutTest","children":["b6476260-0b8f-4c65-ad63-43d4091d1b16"],"befores":[{"name":"setUp","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1772030545474,"stop":1772030547318}],"afters":[],"start":1772030545413,"stop":1772030548797}
